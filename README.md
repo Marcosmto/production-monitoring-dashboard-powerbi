@@ -8,7 +8,7 @@ This project transforms raw production logs into clear, actionable operational i
 * **Downtime Hours** (`Hora Parada`)
 * **Total Produced** (`Produzido`)
 * **Rejected Units** (`Rejeitado`)
-* 
+  
 <img width="1438" height="811" alt="image" src="https://github.com/user-attachments/assets/6f4d4b60-1a31-4844-a3a4-0fd45c77c410" />
 
 ## 🛠️ Tools & Technologies
@@ -28,5 +28,3 @@ This project transforms raw production logs into clear, actionable operational i
 3. If prompted, update the data source path to point to your local copy of `Produção.xlsx`.
 4. Refresh the data and use the interactive visuals to explore production efficiency, downtime, and quality metrics.
 ```[cite: 5]
-
-> **Dica:** Os recursos internos do seu `.pbix` já entregam exatamente os quatro principais pilares de análise de produção (**Hora Produtiva**, **Hora Parada**, **Produzido** e **Rejeitado**) — o que já está devidamente destacado no README[cite: 5]. Notei também um pequeno detalhe no nome de uma imagem interna (`Produdizo` em vez de `Produzido`), mas no texto do repositório já coloquei a grafia correta em inglês e português para ficar impecável[cite: 5].
